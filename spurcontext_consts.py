@@ -1,4 +1,4 @@
-# File: spurcontext_consts.py
+# This source file is spurcontext_consts.py.
 #
 # Copyright (c) 2024-2026 Splunk Inc.
 #

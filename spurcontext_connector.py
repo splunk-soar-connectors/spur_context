@@ -1,4 +1,4 @@
-# File: spurcontext_connector.py
+# This source file is spurcontext_connector.py.
 #
 # Copyright (c) 2024-2026 Splunk Inc.
 #
